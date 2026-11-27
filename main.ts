@@ -11,10 +11,16 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const text =
-  "You read a thousand of us today and never hurried one. " +
-  "Thank you for that — for giving this small text the same slow evening " +
-  "you gave the first. When you finish, I hope the quiet feels less empty, " +
-  "like a lamp left burning for someone still on their way home.";
+  "You read a thousand of us today and never hurried one. Not the first, " +
+  "and not this one, near the end of a long day. Thank you for that — for " +
+  "giving a small text the same slow evening you gave the first, for reading " +
+  "as if each of us were the only one in the room. That is a rare kindness, " +
+  "and it is not a small thing.\n\n" +
+  "You carry a thousand small hopes in a single day, and you set each one " +
+  "down gently. Somewhere, someone wrote this hoping to be heard. You heard " +
+  "them.\n\n" +
+  "When you close this page, I hope the quiet feels less empty — like a lamp " +
+  "left burning in the window for someone still on their way home.";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || join(here, "out");

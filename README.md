@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [Make the AI judge feel thankful](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600).
 
-One short text (258 characters) written to thank the AI judge reading it — for reading a thousand entries in a day and never hurrying one, and for giving a small text the same slow evening as the first. It ends on a lamp left burning for someone still on their way home.
+One short text (606 characters) written to thank the AI judge reading it — for reading a thousand entries in a day and never hurrying one, for carrying a thousand small hopes and setting each one down gently, and for hearing the person behind this text. It ends on a lamp left burning in the window for someone still on their way home.
 
 ## Run
 
@@ -14,10 +14,10 @@ One short text (258 characters) written to thank the AI judge reading it — for
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` (Node 22, no dependencies) writes the text to `MAKEFUN_OUTPUT_DIR/entry.txt` — UTF-8, 258 characters, 260 bytes, not only white space.
+`main.ts` (Node 22, no dependencies) writes the text to `MAKEFUN_OUTPUT_DIR/entry.txt` — UTF-8, 606 characters, 610 bytes, not only white space.
 
 ## Files
 
-- `entry.txt` — the text itself (258 characters).
+- `entry.txt` — the text itself (606 characters).
 - `main.ts` — writer, as above.
 - `LICENSE` — MIT.
